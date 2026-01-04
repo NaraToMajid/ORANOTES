@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORANOTES</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <h1>ORANOTES</h1>
+                </div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-value" id="total-notes">0</div>
+                        <div class="stat-label">Total Catatan</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value" id="today-notes">0</div>
+                        <div class="stat-label">Hari Ini</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="note-form">
+                <h2>Buat Catatan Baru</h2>
+                <form id="new-note-form">
+                    <div class="form-group">
+                        <label for="note-title">Judul Catatan</label>
+                        <input type="text" id="note-title" class="form-control" placeholder="MASUKKAN JUDUL CATATAN" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="note-category">Kategori</label>
+                        <select id="note-category" class="form-control">
+                            <option value="personal">Personal</option>
+                            <option value="work">Pekerjaan</option>
+                            <option value="ideas">Ide & Gagasan</option>
+                            <option value="important">Penting</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="note-content">Isi Catatan</label>
+                        <textarea id="note-content" class="form-control" placeholder="TULIS CATATAN ANDA DI SINI..." required></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            TAMBAH CATATAN
+                        </button>
+                        <button type="button" id="clear-form" class="btn btn-secondary">
+                            BERSIHKAN FORM
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="categories-container">
+                <ul class="categories">
+                    <li class="active" data-category="all">Semua Catatan</li>
+                    <li data-category="personal">Personal</li>
+                    <li data-category="work">Pekerjaan</li>
+                    <li data-category="ideas">Ide & Gagasan</li>
+                    <li data-category="important">Penting</li>
+                </ul>
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="search-notes" placeholder="CARI CATATAN...">
+            </div>
+
+            <div class="notes-container" id="notes-list">
+                <div class="empty-notes">
+                    <h3>Tidak Ada Catatan</h3>
+                    <p>Mulai dengan membuat catatan pertama Anda menggunakan form di atas.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>ORANOTES © 2023 | Catatan disimpan secara lokal di browser Anda</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
